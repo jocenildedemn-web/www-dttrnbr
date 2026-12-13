@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
-<head>
+<head> <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P9KVNZ2P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>www-dttrnbr — Portal Veicular de Transporte de Cargas, Cultura Veicular & Logística | Brasília/DF</title>
